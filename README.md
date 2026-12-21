@@ -61,10 +61,10 @@
 | `index.html` | アプリ本体（画像も埋め込み済み） |
 | `manifest.webmanifest` | ホーム画面追加（PWA）の設定 |
 | `sw.js` | オフライン動作用の Service Worker |
-| `icon-192.png` / `icon-512.png` | アプリアイコン |
-| `icon-maskable-512.png` | Android 用アイコン（まるや角丸に切り抜かれても よいもの） |
-| `apple-touch-icon.png` | iPhone / iPad 用アイコン |
-| `favicon-48.png` | ブラウザのタブ用アイコン |
+| `icons/icon-192.png` / `icons/icon-512.png` | アプリアイコン |
+| `icons/icon-maskable-512.png` | Android 用アイコン（まるや角丸に切り抜かれても よいもの） |
+| `icons/apple-touch-icon.png` | iPhone / iPad 用アイコン |
+| `icons/favicon-48.png` | ブラウザのタブ用アイコン |
 | `.nojekyll` | GitHub Pages の Jekyll 処理を無効にするための空ファイル |
 
 ## 更新するとき

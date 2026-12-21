@@ -3,17 +3,17 @@
 // キャッシュ名はアプリ固有の接頭辞を付け、同じ Organization の他アプリと衝突しないようにする。
 // ファイルを更新したら VERSION を上げること。
 const PREFIX = 'zeroaddlab-hiyoko-narabe-';
-const VERSION = 'v4';
+const VERSION = 'v5';
 const CACHE = PREFIX + VERSION;
 const ASSETS = [
   './',
   './index.html',
   './manifest.webmanifest',
-  './icon-192.png',
-  './icon-512.png',
-  './icon-maskable-512.png',
-  './apple-touch-icon.png',
-  './favicon-48.png'
+  './icons/icon-192.png',
+  './icons/icon-512.png',
+  './icons/icon-maskable-512.png',
+  './icons/apple-touch-icon.png',
+  './icons/favicon-48.png'
 ];
 
 self.addEventListener('install', event => {
