@@ -3,7 +3,7 @@
 // キャッシュ名はアプリ固有の接頭辞を付け、同じ Organization の他アプリと衝突しないようにする。
 // ファイルを更新したら VERSION を上げること。
 const PREFIX = 'zeroaddlab-hiyoko-narabe-';
-const VERSION = 'v1';
+const VERSION = 'v4';
 const CACHE = PREFIX + VERSION;
 const ASSETS = [
   './',
